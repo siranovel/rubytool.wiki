@@ -24,4 +24,16 @@
   - $:
   - $LOADED_FEATURES  
 ![rbconst](https://github.com/siranovel/rubytool/blob/master/images/pkgRbConst.jpg)
+* rbconfig  
+  rubyのRbConfig::CONFIG情報を表示
+  表示項目
+  - topdir
+  - build_os
+  - host_os
+  - host_cpu
+  - includedir, libdir, rubylibdir
+  - archdir, htmldir, pdfdir
+  - sitearchdir, vendorarchdir  
+![rbconst](https://github.com/siranovel/rubytool/blob/master/images/pkgRbConfig.jpg)
+
 
